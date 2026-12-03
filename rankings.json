@@ -4,7 +4,7 @@
     "name": "Georgia",
     "conference": "SEC",
     "logo": "/team-logos/georgia.png",
-    "record": "10-1",
+    "record": "11-1",
     "champ": true
   },
   {
@@ -12,7 +12,7 @@
     "name": "Utah",
     "conference": "Big 12",
     "logo": "/team-logos/utah.png",
-    "record": "11-0",
+    "record": "12-0",
     "champ": true
   },
   {
@@ -20,7 +20,7 @@
     "name": "Texas",
     "conference": "SEC",
     "logo": "/team-logos/texas.png",
-    "record": "9-2",
+    "record": "10-2",
     "champ": false
   },
   {
@@ -28,7 +28,7 @@
     "name": "Notre Dame",
     "conference": "Ind",
     "logo": "/team-logos/notre-dame.png",
-    "record": "10-1",
+    "record": "11-1",
     "champ": false
   },
   {
@@ -36,87 +36,87 @@
     "name": "Tennessee",
     "conference": "SEC",
     "logo": "/team-logos/tennessee.png",
-    "record": "9-2",
+    "record": "10-2",
     "champ": false
   },
   {
     "id": 6,
-    "name": "Alabama",
-    "conference": "SEC",
-    "logo": "/team-logos/alabama.png",
-    "record": "9-2",
-    "champ": false
-  },
-  {
-    "id": 7,
     "name": "Miami",
     "conference": "ACC",
     "logo": "/team-logos/miami.png",
-    "record": "10-1",
+    "record": "11-1",
     "champ": true
   },
   {
-    "id": 8,
+    "id": 7,
     "name": "Wake Forest",
     "conference": "ACC",
     "logo": "/team-logos/wake-forest.png",
-    "record": "10-1",
+    "record": "11-1",
+    "champ": false
+  },
+  {
+    "id": 8,
+    "name": "BYU",
+    "conference": "Big 12",
+    "logo": "/team-logos/byu.png",
+    "record": "10-2",
     "champ": false
   },
   {
     "id": 9,
-    "name": "UCLA",
-    "conference": "Big Ten",
-    "logo": "/team-logos/ucla.png",
-    "record": "10-1",
-    "champ": true
-  },
-  {
-    "id": 10,
-    "name": "BYU",
-    "conference": "Big 12",
-    "logo": "/team-logos/byu.png",
-    "record": "9-2",
-    "champ": false
-  },
-  {
-    "id": 11,
     "name": "Texas Tech",
     "conference": "Big 12",
     "logo": "/team-logos/texas-tech.png",
-    "record": "10-1",
+    "record": "11-1",
+    "champ": false
+  },
+  {
+    "id": 10,
+    "name": "Iowa",
+    "conference": "Big Ten",
+    "logo": "/team-logos/iowa.png",
+    "record": "10-2",
+    "champ": true
+  },
+  {
+    "id": 11,
+    "name": "Indiana",
+    "conference": "Big Ten",
+    "logo": "/team-logos/indiana.png",
+    "record": "10-2",
     "champ": false
   },
   {
     "id": 12,
-    "name": "Oregon",
+    "name": "USC",
     "conference": "Big Ten",
-    "logo": "/team-logos/oregon.png",
-    "record": "8-3",
+    "logo": "/team-logos/usc.png",
+    "record": "9-3",
     "champ": false
   },
   {
     "id": 13,
-    "name": "Iowa",
-    "conference": "Big Ten",
-    "logo": "/team-logos/iowa.png",
-    "record": "9-2",
+    "name": "Alabama",
+    "conference": "SEC",
+    "logo": "/team-logos/alabama.png",
+    "record": "9-3",
     "champ": false
   },
   {
     "id": 14,
-    "name": "Indiana",
+    "name": "UCLA",
     "conference": "Big Ten",
-    "logo": "/team-logos/indiana.png",
-    "record": "9-2",
+    "logo": "/team-logos/ucla.png",
+    "record": "10-2",
     "champ": false
   },
   {
     "id": 15,
-    "name": "USC",
-    "conference": "Big Ten",
-    "logo": "/team-logos/usc.png",
-    "record": "8-3",
+    "name": "Oklahoma",
+    "conference": "SEC",
+    "logo": "/team-logos/oklahoma.png",
+    "record": "8-4",
     "champ": false
   },
   {
@@ -124,15 +124,15 @@
     "name": "Arizona",
     "conference": "Big 12",
     "logo": "/team-logos/arizona.png",
-    "record": "8-3",
+    "record": "9-3",
     "champ": false
   },
   {
     "id": 17,
-    "name": "Oklahoma",
-    "conference": "SEC",
-    "logo": "/team-logos/oklahoma.png",
-    "record": "7-4",
+    "name": "Oregon",
+    "conference": "Big Ten",
+    "logo": "/team-logos/oregon.png",
+    "record": "8-4",
     "champ": false
   },
   {
@@ -140,63 +140,63 @@
     "name": "Houston",
     "conference": "Big 12",
     "logo": "/team-logos/houston.png",
-    "record": "8-3",
+    "record": "9-3",
     "champ": false
   },
   {
     "id": 19,
-    "name": "Louisville",
-    "conference": "ACC",
-    "logo": "/team-logos/louisville.png",
-    "record": "8-3",
+    "name": "Florida",
+    "conference": "SEC",
+    "logo": "/team-logos/florida.png",
+    "record": "8-4",
     "champ": false
   },
   {
     "id": 20,
-    "name": "Florida",
-    "conference": "SEC",
-    "logo": "/team-logos/florida.png",
-    "record": "7-4",
+    "name": "Ohio State",
+    "conference": "Big Ten",
+    "logo": "/team-logos/ohio-state.png",
+    "record": "8-4",
     "champ": false
   },
   {
     "id": 21,
-    "name": "Ohio State",
-    "conference": "Big Ten",
-    "logo": "/team-logos/ohio-state.png",
-    "record": "7-4",
+    "name": "Ole Miss",
+    "conference": "SEC",
+    "logo": "/team-logos/ole-miss.png",
+    "record": "8-4",
     "champ": false
   },
   {
     "id": 22,
-    "name": "Ole Miss",
-    "conference": "SEC",
-    "logo": "/team-logos/ole-miss.png",
-    "record": "7-4",
+    "name": "Washington",
+    "conference": "Big Ten",
+    "logo": "/team-logos/washington.png",
+    "record": "8-4",
     "champ": false
   },
   {
     "id": 23,
-    "name": "Missouri",
+    "name": "Auburn",
     "conference": "SEC",
-    "logo": "/team-logos/missouri.png",
-    "record": "7-4",
+    "logo": "/team-logos/auburn.png",
+    "record": "8-4",
     "champ": false
   },
   {
     "id": 24,
-    "name": "Washington",
-    "conference": "Big Ten",
-    "logo": "/team-logos/washington.png",
-    "record": "7-4",
+    "name": "Kentucky",
+    "conference": "SEC",
+    "logo": "/team-logos/kentucky.png",
+    "record": "8-4",
     "champ": false
   },
   {
     "id": 25,
-    "name": "Nebraska",
+    "name": "Wisconsin",
     "conference": "Big Ten",
-    "logo": "/team-logos/nebraska.png",
-    "record": "7-4",
+    "logo": "/team-logos/wisconsin.png",
+    "record": "8-4",
     "champ": false
   }
 ]
